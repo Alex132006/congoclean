@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contactez Congo Clean à Brazzaville. Téléphone, WhatsApp, e-mail, horaires, formulaire de contact et zones d’intervention."
+    />
+    <meta name="theme-color" content="#f5f8fc" />
+    <title>Contact — Congo Clean</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+    <script src="js/script.js" defer></script>
+    <script src="js/contact.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="brand" href="index.html#accueil" aria-label="Congo Clean, accueil">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M20 3.5 23.8 15l11.7 3.8-11.7 3.8L20 34.5l-3.8-11.9L4.5 18.8 16.2 15 20 3.5Z" fill="currentColor" />
+              <path d="m31 4 1.7 5.2L38 11l-5.3 1.8L31 18l-1.8-5.2L24 11l5.2-1.8L31 4Z" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-name">CONGO<span>CLEAN</span></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="sr-only">Ouvrir le menu</span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Navigation principale">
+          <a href="index.html#accueil">Accueil</a>
+          <a href="services.html">Nos services</a>
+          <a href="reservation.html">Réserver en ligne</a>
+          <a href="devis.html">Demander un devis</a>
+          <a class="button button-small button-blue" href="index.html#accueil">Retour accueil <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="page-header">
+        <div class="container">
+          <p class="eyebrow reveal"><span class="eyebrow-dot"></span> Entrons en contact</p>
+          <h1 class="reveal">Contactez<br /><span>Congo Clean.</span></h1>
+          <p class="section-intro reveal">
+            Une question, une demande de devis ou une réservation ? Nous sommes à votre écoute à Brazzaville.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact section">
+        <div class="container">
+          <div class="contact-layout reveal">
+            <div class="contact-info">
+              <div class="info-card">
+                <h3>Téléphone</h3>
+                <p>Appelez-nous pour une demande rapide ou une réservation.</p>
+                <a href="tel:+24206XXXXXXX" class="contact-link">+242 06 XXX XX XX</a>
+              </div>
+              <div class="info-card">
+                <h3>WhatsApp</h3>
+                <p>Écrivez-nous sur WhatsApp pour un devis ou une question.</p>
+                <a href="https://wa.me/24206XXXXXXX" target="_blank" rel="noopener" class="contact-link">Ouvrir WhatsApp</a>
+              </div>
+              <div class="info-card">
+                <h3>E-mail</h3>
+                <p>Envoyez-nous un message pour toute demande écrite.</p>
+                <a href="mailto:contact@congoclean.cg" class="contact-link">contact@congoclean.cg</a>
+              </div>
+              <div class="info-card">
+                <h3>Horaires</h3>
+                <p>Nous sommes disponibles sur ces plages horaires.</p>
+                <ul class="hours-list">
+                  <li><span>Lundi – Vendredi</span><span>8h00 – 17h00</span></li>
+                  <li><span>Samedi</span><span>8h00 – 12h00</span></li>
+                  <li><span>Dimanche</span><span>Fermé</span></li>
+                </ul>
+              </div>
+              <div class="info-card">
+                <h3>Zone d’intervention</h3>
+                <p>Nous couvrons tous les quartiers de Brazzaville.</p>
+                <ul class="zones-list">
+                  <li>Centre-ville</li>
+                  <li>Poto-Poto</li>
+                  <li>Moungali</li>
+                  <li>Ouenzé</li>
+                  <li>Talangaï</li>
+                  <li>Mfilou</li>
+                  <li>Makélékélé</li>
+                  <li>Bacongo</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="contact-form-wrap">
+              <form id="contact-form" novalidate class="contact-form">
+                <h2 class="form-title">Envoyez-nous un message</h2>
+                <p class="form-subtitle">Remplissez le formulaire, nous vous répondrons dans les plus brefs délais.</p>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="cf-name">Nom et prénoms <span class="required">*</span></label>
+                    <input type="text" id="cf-name" name="name" required placeholder="Ex: Jean Dupont" />
+                    <span class="field-error" id="error-cf-name"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="cf-email">E-mail <span class="required">*</span></label>
+                    <input type="email" id="cf-email" name="email" required placeholder="exemple@domaine.com" />
+                    <span class="field-error" id="error-cf-email"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="cf-phone">Téléphone <span class="required">*</span></label>
+                    <input type="tel" id="cf-phone" name="phone" required placeholder="+242 06 XX XX XX XX" />
+                    <span class="field-error" id="error-cf-phone"></span>
+                  </div>
+                  <div class="form-group full-width">
+                    <label for="cf-subject">Objet du message</label>
+                    <select id="cf-subject" name="subject">
+                      <option value="devis">Demande de devis</option>
+                      <option value="reservation">Demande de réservation</option>
+                      <option value="information">Renseignements</option>
+                      <option value="autre">Autre</option>
+                    </select>
+                  </div>
+                  <div class="form-group full-width">
+                    <label for="cf-message">Votre message <span class="required">*</span></label>
+                    <textarea id="cf-message" name="message" rows="5" required placeholder="Décrivez votre besoin…"></textarea>
+                    <span class="field-error" id="error-cf-message"></span>
+                  </div>
+                </div>
+                <button type="submit" class="button button-blue" id="cf-submit">Envoyer le message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact-confirmation" style="display:none;">
+        <div class="container">
+          <div class="confirmation-card reveal">
+            <div class="confirmation-icon" aria-hidden="true">✓</div>
+            <h2>Message envoyé</h2>
+            <p>Votre message a été transmis avec succès à Congo Clean.</p>
+            <p>Nous vous répondrons dans les plus brefs délais.</p>
+            <a href="index.html#accueil" class="button button-blue">Retour à l’accueil</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <a class="brand footer-brand" href="index.html#accueil" aria-label="Congo Clean, retour en haut">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M20 3.5 23.8 15l11.7 3.8-11.7 3.8L20 34.5l-3.8-11.9L4.5 18.8 16.2 15 20 3.5Z" fill="currentColor" />
+              <path d="m31 4 1.7 5.2L38 11l-5.3 1.8L31 18l-1.8-5.2L24 11l5.2-1.8L31 4Z" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-name">CONGO<span>CLEAN</span></span>
+        </a>
+        <p>L’éclat du propre, à votre portée.</p>
+        <span class="copyright">© <span id="current-year"></span> Congo Clean — EMA TECH</span>
+      </div>
+    </footer>
+  </body>
+</html>

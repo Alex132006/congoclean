@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Demandez un devis gratuit pour votre prestation de nettoyage avec Congo Clean à Brazzaville. Possibilité de joindre des photos."
+    />
+    <meta name="theme-color" content="#f5f8fc" />
+    <title>Demande de devis — Congo Clean</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/quote.css" />
+    <script src="js/script.js" defer></script>
+    <script src="js/quote.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="brand" href="index.html#accueil" aria-label="Congo Clean, accueil">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M20 3.5 23.8 15l11.7 3.8-11.7 3.8L20 34.5l-3.8-11.9L4.5 18.8 16.2 15 20 3.5Z" fill="currentColor" />
+              <path d="m31 4 1.7 5.2L38 11l-5.3 1.8L31 18l-1.8-5.2L24 11l5.2-1.8L31 4Z" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-name">CONGO<span>CLEAN</span></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="sr-only">Ouvrir le menu</span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Navigation principale">
+          <a href="index.html#accueil">Accueil</a>
+          <a href="services.html">Nos services</a>
+          <a href="reservation.html">Réserver en ligne</a>
+          <a href="index.html#contact">Contact</a>
+          <a class="button button-small button-blue" href="index.html#accueil">Retour accueil <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="page-header">
+        <div class="container">
+          <p class="eyebrow reveal"><span class="eyebrow-dot"></span> Devis gratuit et sans engagement</p>
+          <h1 class="reveal">Demandez votre<br /><span>devis personnalisé.</span></h1>
+          <p class="section-intro reveal">
+            Décrivez votre besoin, indiquez vos coordonnées et joignez des photos si vous le souhaitez.
+          </p>
+        </div>
+      </section>
+
+      <section class="quote section" id="devis">
+        <div class="container">
+          <div class="quote-wrap reveal">
+            <div class="quote-form-card">
+              <form id="quote-form" novalidate>
+                <div class="form-section">
+                  <h2 class="form-section-title">1. Votre demande</h2>
+                  <div class="form-grid">
+                    <div class="form-group">
+                      <label for="quote-service">Type de prestation <span class="required">*</span></label>
+                      <select id="quote-service" name="quote-service" required>
+                        <option value="">Sélectionner une prestation</option>
+                        <optgroup label="Nettoyage automobile">
+                          <option value="lavage-exterieur">Lavage extérieur</option>
+                          <option value="lavage-interieur">Nettoyage intérieur</option>
+                          <option value="detailing">Détailing complet</option>
+                        </optgroup>
+                        <optgroup label="Nettoyage textile">
+                          <option value="canapes">Nettoyage de canapés</option>
+                          <option value="sieges-auto">Nettoyage de sièges auto</option>
+                          <option value="rideaux">Nettoyage de rideaux</option>
+                        </optgroup>
+                        <optgroup label="Nettoyage après chantier">
+                          <option value="deblayage">Déblayage de gravats</option>
+                          <option value="fin-chantier">Nettoyage fin de chantier</option>
+                          <option value="lessivage">Lessivage murs et plafonds</option>
+                        </optgroup>
+                        <optgroup label="Services complémentaires">
+                          <option value="entretien-regulier">Entretien régulier</option>
+                          <option value="vitrerie">Nettoyage de vitrerie</option>
+                          <option value="desinfection">Désinfection des surfaces</option>
+                        </optgroup>
+                      </select>
+                      <span class="field-error" id="error-quote-service"></span>
+                    </div>
+                    <div class="form-group">
+                      <label for="quote-surface">Surface approximative (m²)</label>
+                      <input type="number" id="quote-surface" name="quote-surface" min="0" placeholder="Ex: 80" />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-section">
+                  <h2 class="form-section-title">2. Vos coordonnées</h2>
+                  <div class="form-grid">
+                    <div class="form-group">
+                      <label for="quote-name">Nom et prénoms <span class="required">*</span></label>
+                      <input type="text" id="quote-name" name="quote-name" required placeholder="Ex: Jean Dupont" />
+                      <span class="field-error" id="error-quote-name"></span>
+                    </div>
+                    <div class="form-group">
+                      <label for="quote-email">E-mail <span class="required">*</span></label>
+                      <input type="email" id="quote-email" name="quote-email" required placeholder="exemple@domaine.com" />
+                      <span class="field-error" id="error-quote-email"></span>
+                    </div>
+                    <div class="form-group">
+                      <label for="quote-phone">Téléphone / WhatsApp <span class="required">*</span></label>
+                      <input type="tel" id="quote-phone" name="quote-phone" required placeholder="+242 06 XX XX XX XX" />
+                      <span class="field-error" id="error-quote-phone"></span>
+                    </div>
+                    <div class="form-group full-width">
+                      <label for="quote-address">Adresse d’intervention</label>
+                      <input type="text" id="quote-address" name="quote-address" placeholder="Avenue, rue, numéro, bâtiment…" />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-section">
+                  <h2 class="form-section-title">3. Photos (optionnel)</h2>
+                  <p class="form-hint">Vous pouvez joindre jusqu’à 4 photos pour nous aider à évaluer votre besoin (formats JPG, PNG, max 5 Mo chacune).</p>
+                  <div class="form-group full-width">
+                    <label class="file-label" for="quote-photos">
+                      <span class="file-icon" aria-hidden="true">📎</span>
+                      <span>Sélectionner des photos</span>
+                    </label>
+                    <input type="file" id="quote-photos" name="quote-photos" accept="image/*" multiple />
+                    <div id="photo-list" class="photo-list"></div>
+                    <span class="field-error" id="error-quote-photos"></span>
+                  </div>
+                </div>
+
+                <div class="form-section">
+                  <h2 class="form-section-title">4. Message</h2>
+                  <div class="form-grid">
+                    <div class="form-group full-width">
+                      <label for="quote-message">Précisions sur votre besoin</label>
+                      <textarea id="quote-message" name="quote-message" rows="5" placeholder="Décrivez les surfaces, les contraintes d’accès, vos disponibilités…"></textarea>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="button button-blue" id="quote-submit">
+                    Envoyer la demande de devis
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <div class="quote-info reveal">
+              <div class="quote-info-card">
+                <h3>Comment cela se passe-t-il ?</h3>
+                <ol class="quote-steps">
+                  <li>
+                    <strong>Envoi de la demande</strong> — Remplissez le formulaire et joignez des photos si souhaité.
+                  </li>
+                  <li>
+                    <strong>Étude de votre besoin</strong> — Notre équipe analyse les informations transmises.
+                  </li>
+                  <li>
+                    <strong>Devis sous 24 à 48h</strong> — Vous recevez un devis détaillé par e-mail ou WhatsApp.
+                  </li>
+                  <li>
+                    <strong>Confirmation et planning</strong> — Nous fixons ensemble la date de l’intervention.
+                  </li>
+                </ol>
+                <div class="quote-contact">
+                  <p><strong>Contact direct :</strong> +242 06 XXX XX XX</p>
+                  <p><strong>E-mail :</strong> contact@congoclean.cg</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="quote-confirmation" style="display:none;">
+        <div class="container">
+          <div class="confirmation-card reveal">
+            <div class="confirmation-icon" aria-hidden="true">✓</div>
+            <h2>Demande de devis envoyée</h2>
+            <p>Votre demande a été transmise avec succès à Congo Clean.</p>
+            <p>Nous vous enverrons un devis détaillé sous 24 à 48 heures par e-mail ou WhatsApp.</p>
+            <a href="index.html#accueil" class="button button-blue">Retour à l’accueil</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <a class="brand footer-brand" href="index.html#accueil" aria-label="Congo Clean, retour en haut">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M20 3.5 23.8 15l11.7 3.8-11.7 3.8L20 34.5l-3.8-11.9L4.5 18.8 16.2 15 20 3.5Z" fill="currentColor" />
+              <path d="m31 4 1.7 5.2L38 11l-5.3 1.8L31 18l-1.8-5.2L24 11l5.2-1.8L31 4Z" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-name">CONGO<span>CLEAN</span></span>
+        </a>
+        <p>L’éclat du propre, à votre portée.</p>
+        <span class="copyright">© <span id="current-year"></span> Congo Clean — EMA TECH</span>
+      </div>
+    </footer>
+  </body>
+</html>

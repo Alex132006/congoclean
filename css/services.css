@@ -1,0 +1,187 @@
+/* ============================================================
+   services.css — Catalogue des services (Congo Clean)
+   Design cohérent avec styles.css (bleu/blanc, DM Sans, Manrope)
+   ============================================================ */
+
+#page-header {
+  padding-block: 70px 40px;
+  background: linear-gradient(135deg, var(--blue-deep), var(--blue));
+  color: var(--white);
+  text-align: center;
+}
+
+#page-header .eyebrow {
+  color: #b9d8ff;
+  justify-content: center;
+}
+
+#page-header h1 {
+  color: var(--white);
+  margin-bottom: 16px;
+}
+
+#page-header h1 span {
+  color: #d7e9ff;
+}
+
+#page-header .section-intro {
+  color: rgb(255 255 255 / 85%);
+  max-width: 560px;
+  margin: 0 auto;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.category-nav {
+  padding-block: 30px 0;
+  background: var(--white);
+}
+
+.category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.category-tab {
+  padding: 10px 20px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: all 180ms ease;
+}
+
+.category-tab:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.category-tab.active {
+  background: var(--blue);
+  color: var(--white);
+  border-color: var(--blue);
+}
+
+.service-catalog {
+  padding-block: 60px;
+  background: var(--paper);
+}
+
+.category-heading {
+  margin-bottom: 30px;
+}
+
+.category-heading h2 {
+  margin-bottom: 8px;
+  font-size: clamp(28px, 4vw, 36px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.category-heading p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.category-panel.hidden {
+  display: none;
+}
+
+.service-card-body h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.service-card-body p {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+  min-height: 68px;
+}
+
+.service-price {
+  display: block;
+  margin-top: 6px;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.service-card-featured .service-price {
+  color: #d7e9ff;
+}
+
+.cta-panel {
+  display: grid;
+  grid-template-columns: 1fr 0.5fr;
+  gap: 70px;
+  align-items: center;
+  padding: 58px 70px;
+  border-radius: 10px;
+  background: linear-gradient(115deg, #123f78, #1769d2);
+  color: var(--white);
+  overflow: hidden;
+}
+
+.cta-copy h2 {
+  margin-bottom: 17px;
+  color: var(--white);
+  font-size: clamp(40px, 5vw, 58px);
+}
+
+.cta-copy > p:last-child {
+  max-width: 400px;
+  margin-bottom: 0;
+  color: rgb(255 255 255 / 75%);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.cta-panel .button {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.cta-panel .button:hover {
+  background: var(--blue-deep);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 900px) {
+  .category-tabs {
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+
+  .cta-panel {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    padding-inline: 45px;
+  }
+
+  .cta-panel .button {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 680px) {
+  .cta-panel {
+    padding: 37px 25px;
+  }
+
+  .cta-copy h2 {
+    font-size: 48px;
+  }
+}

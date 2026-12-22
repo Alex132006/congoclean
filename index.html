@@ -5,18 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Congo Clean — lavage automobile et nettoyage de maisons et locaux à Brazzaville."
+      content="Congo Clean — entreprise de nettoyage professionnel à Brazzaville. Lavage automobile, nettoyage textile, après chantier et services complémentaires. Devis gratuit et réservation en ligne."
     />
     <meta name="theme-color" content="#f5f8fc" />
-    <title>Congo Clean — La propreté, en toute simplicité</title>
+    <title>Congo Clean — L'éclat du propre, à votre portée.</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/script.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -39,9 +39,12 @@
 
         <nav class="primary-nav" id="primary-nav" aria-label="Navigation principale">
           <a href="#services">Nos services</a>
+          <a href="#tarifs">Tarifs</a>
+          <a href="#reservation">Réserver</a>
+          <a href="#galerie">Réalisations</a>
           <a href="#apropos">À propos</a>
           <a href="#contact">Contact</a>
-          <a class="button button-small button-blue" href="#contact">Demander un devis <span aria-hidden="true">↗</span></a>
+          <a class="button button-small button-blue" href="#devis">Demander un devis <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
     </header>
@@ -112,7 +115,7 @@
               <p class="card-number">01 / AUTOMOBILE</p>
               <h3>Lavage auto</h3>
               <p>Pour garder votre véhicule propre et agréable, à l’intérieur comme à l’extérieur.</p>
-              <a href="#contact" class="card-link" aria-label="En savoir plus sur le lavage auto">En savoir plus <span aria-hidden="true">↗</span></a>
+              <a href="#reservation" class="card-link" aria-label="Réserver un lavage auto">Réserver <span aria-hidden="true">↗</span></a>
             </article>
 
             <article class="service-card service-card-featured reveal">
@@ -125,7 +128,7 @@
               <p class="card-number">02 / HABITATION</p>
               <h3>Nettoyage de maison</h3>
               <p>Un intérieur propre et accueillant, pour profiter pleinement de votre chez-vous.</p>
-              <a href="#contact" class="card-link" aria-label="En savoir plus sur le nettoyage de maison">En savoir plus <span aria-hidden="true">↗</span></a>
+              <a href="#reservation" class="card-link" aria-label="Réserver un nettoyage de maison">Réserver <span aria-hidden="true">↗</span></a>
             </article>
 
             <article class="service-card reveal">
@@ -137,37 +140,342 @@
               <p class="card-number">03 / PROFESSIONNELS</p>
               <h3>Nettoyage de locaux</h3>
               <p>Des espaces de travail soignés pour accueillir vos équipes et vos visiteurs.</p>
-              <a href="#contact" class="card-link" aria-label="En savoir plus sur le nettoyage de locaux">En savoir plus <span aria-hidden="true">↗</span></a>
+              <a href="#reservation" class="card-link" aria-label="Réserver un nettoyage de locaux">Réserver <span aria-hidden="true">↗</span></a>
             </article>
           </div>
           <p class="services-footnote reveal">Un besoin particulier ? Parlons-en, nous étudierons ensemble la prestation adaptée.</p>
         </div>
       </section>
 
-      <section class="about section" id="apropos">
-        <div class="container about-grid">
-          <div class="about-visual reveal">
-            <img
-              src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85"
-              alt="Intérieur lumineux et bien entretenu"
-              loading="lazy"
-            />
-            <div class="about-stamp"><span>CONGO<br />CLEAN</span><span class="stamp-star" aria-hidden="true">✦</span></div>
-          </div>
-          <div class="about-copy reveal">
-            <p class="eyebrow">À propos de Congo Clean</p>
-            <h2>Le soin du détail<br />fait toute <span>la différence.</span></h2>
-            <p>
-              Nous croyons qu’un environnement propre change la façon dont on se sent.
-              C’est pourquoi Congo Clean propose des services de lavage et de nettoyage
-              pour les particuliers comme pour les professionnels à Brazzaville.
+      <section class="advantages section" id="avantages">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Pourquoi choisir Congo Clean</p>
+              <h2>Votre satisfaction,<br /><span>notre priorité.</span></h2>
+            </div>
+            <p class="section-intro">
+              Une démarche rigoureuse, des produits adaptés et une équipe formée pour chaque type d’intervention.
             </p>
-            <p>
-              Notre priorité : comprendre votre besoin et vous offrir une prestation
-              sérieuse, soignée et adaptée.
-            </p>
-            <a class="text-link" href="#contact">Parlons de votre besoin <span aria-hidden="true">→</span></a>
           </div>
+
+          <div class="advantage-grid reveal">
+            <article class="advantage-card">
+              <div class="advantage-icon" aria-hidden="true">✦</div>
+              <h3>Intervention rapide</h3>
+              <p>Nous nous déplaçons dans tous les quartiers de Brazzaville selon votre disponibilité.</p>
+            </article>
+            <article class="advantage-card">
+              <div class="advantage-icon" aria-hidden="true">✧</div>
+              <h3>Produits respectueux</h3>
+              <p>Des produits de nettoyage efficaces, sélectionnés pour préserver vos surfaces et votre santé.</p>
+            </article>
+            <article class="advantage-card">
+              <div class="advantage-icon" aria-hidden="true">✦</div>
+              <h3>Devis transparent</h3>
+              <p>Un tarif clair, sans surprise, établi selon la prestation et la surface à traiter.</p>
+            </article>
+            <article class="advantage-card">
+              <div class="advantage-icon" aria-hidden="true">✧</div>
+              <h3>Suivi personnalisé</h3>
+              <p>Un interlocuteur dédié avant, pendant et après chaque intervention.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="pricing section" id="tarifs">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Nos tarifs</p>
+              <h2>Des prix clairs,<br /><span>sans surprise.</span></h2>
+            </div>
+            <p class="section-intro">
+              Les tarifs ci-dessous sont donnés à titre indicatif. Un devis précis est établi après visite ou selon vos informations.
+            </p>
+          </div>
+
+          <div class="pricing-grid reveal">
+            <article class="pricing-card">
+              <div class="pricing-header">
+                <span class="pricing-category">Automobile</span>
+                <h3>Lavage auto</h3>
+              </div>
+              <div class="pricing-price">
+                <span class="currency">FCFA</span>
+                <span class="amount">5 000</span>
+              </div>
+              <p class="pricing-note">Extérieur + intérieur, véhicule léger</p>
+              <ul class="pricing-list">
+                <li>Lavage extérieur complet</li>
+                <li>Dépoussiérage intérieur</li>
+                <li>Nettoyage vitres</li>
+              </ul>
+              <a href="#reservation" class="button button-blue" style="width:100%;justify-content:center;">Réserver</a>
+            </article>
+
+            <article class="pricing-card pricing-card-featured">
+              <div class="pricing-badge">Populaire</div>
+              <div class="pricing-header">
+                <span class="pricing-category">Habitation</span>
+                <h3>Nettoyage maison</h3>
+              </div>
+              <div class="pricing-price">
+                <span class="currency">FCFA</span>
+                <span class="amount">15 000</span>
+              </div>
+              <p class="pricing-note">Par pièce, selon surface</p>
+              <ul class="pricing-list">
+                <li>Nettoyage sols et surfaces</li>
+                <li>Sanitaires et cuisine</li>
+                <li>Dépoussiérage meubles</li>
+              </ul>
+              <a href="#reservation" class="button button-blue" style="width:100%;justify-content:center;">Réserver</a>
+            </article>
+
+            <article class="pricing-card">
+              <div class="pricing-header">
+                <span class="pricing-category">Professionnels</span>
+                <h3>Nettoyage locaux</h3>
+              </div>
+              <div class="pricing-price">
+                <span class="currency">FCFA</span>
+                <span class="amount">20 000</span>
+              </div>
+              <p class="pricing-note">Bureaux et commerces</p>
+              <ul class="pricing-list">
+                <li>Entretien des espaces de travail</li>
+                <li>Nettoyage vitrerie</li>
+                <li>Gestion des déchets</li>
+              </ul>
+              <a href="#reservation" class="button button-blue" style="width:100%;justify-content:center;">Réserver</a>
+            </article>
+          </div>
+          <p class="pricing-footnote reveal">Tarifs indicatifs en FCFA. Contactez-nous pour un devis personnalisé.</p>
+        </div>
+      </section>
+
+      <section class="promotions section" id="promotions">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Promotions en cours</p>
+              <h2>Profitez de nos<br /><span>offres du moment.</span></h2>
+            </div>
+            <p class="section-intro">
+              Des offres saisonnières pour entretenir vos espaces à prix avantageux.
+            </p>
+          </div>
+
+          <div class="promotion-grid reveal">
+            <article class="promotion-card">
+              <div class="promotion-badge">-15%</div>
+              <div class="promotion-copy">
+                <h3>Lavage auto complet</h3>
+                <p>Extérieur et intérieur pour véhicule léger.</p>
+                <span class="promotion-valid">Valable jusqu’au 31 décembre</span>
+              </div>
+              <a href="#reservation" class="button button-blue" style="width:100%;justify-content:center;">En profiter</a>
+            </article>
+            <article class="promotion-card">
+              <div class="promotion-badge">-10%</div>
+              <div class="promotion-copy">
+                <h3>Nettoyage maison</h3>
+                <p>Forfait 3 pièces, produits inclus.</p>
+                <span class="promotion-valid">Offre de lancement</span>
+              </div>
+              <a href="#reservation" class="button button-blue" style="width:100%;justify-content:center;">En profiter</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials section" id="temoignages" style="background:#f3f7fc;">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Ce qu’ils disent de nous</p>
+              <h2>La confiance de nos<br /><span>clients.</span></h2>
+            </div>
+            <p class="section-intro">
+              Témoignages recueillis auprès de particuliers et professionnels de Brazzaville.
+            </p>
+          </div>
+
+          <div class="testimonial-grid reveal">
+            <article class="testimonial-card">
+              <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+              <p class="testimonial-text">
+                Un service impeccable pour mon véhicule. L’équipe est ponctuelle et soignée.
+              </p>
+              <div class="testimonial-author">
+                <strong>M. K.</strong>
+                <span>Brazzaville</span>
+              </div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+              <p class="testimonial-text">
+                Nos locaux n’ont jamais été aussi propres. Je recommande Congo Clean sans hésiter.
+              </p>
+              <div class="testimonial-author">
+                <strong>Cabinet D.</strong>
+                <span>Centre-ville</span>
+              </div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-stars" aria-hidden="true">★★★★☆</div>
+              <p class="testimonial-text">
+                Intervention rapide et devis respecté. Ma maison est comme neuve.
+              </p>
+              <div class="testimonial-author">
+                <strong>Mme N.</strong>
+                <span>Poto-Poto</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery section" id="galerie">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Réalisations</p>
+              <h2>Avant / Après,<br /><span>le résultat parle.</span></h2>
+            </div>
+            <p class="section-intro">
+              Exemples concrets d’interventions réalisées à Brazzaville.
+            </p>
+          </div>
+
+          <div class="gallery-filters reveal">
+            <button class="filter-btn active" data-filter="all">Toutes</button>
+            <button class="filter-btn" data-filter="automobile">Automobile</button>
+            <button class="filter-btn" data-filter="habitation">Habitation</button>
+            <button class="filter-btn" data-filter="professionnels">Professionnels</button>
+          </div>
+
+          <div class="gallery-grid reveal" id="gallery-grid">
+            <article class="gallery-item" data-category="automobile">
+              <div class="gallery-frame">
+                <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=600&q=80" alt="Avant après lavage auto" loading="lazy" />
+                <div class="gallery-overlay">
+                  <span class="gallery-tag">Automobile</span>
+                  <span class="gallery-action">Voir <span aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </article>
+            <article class="gallery-item" data-category="habitation">
+              <div class="gallery-frame">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" alt="Avant après nettoyage maison" loading="lazy" />
+                <div class="gallery-overlay">
+                  <span class="gallery-tag">Habitation</span>
+                  <span class="gallery-action">Voir <span aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </article>
+            <article class="gallery-item" data-category="professionnels">
+              <div class="gallery-frame">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80" alt="Avant après nettoyage bureaux" loading="lazy" />
+                <div class="gallery-overlay">
+                  <span class="gallery-tag">Professionnels</span>
+                  <span class="gallery-action">Voir <span aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </article>
+            <article class="gallery-item" data-category="automobile">
+              <div class="gallery-frame">
+                <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=600&q=80" alt="Avant après detailing auto" loading="lazy" />
+                <div class="gallery-overlay">
+                  <span class="gallery-tag">Automobile</span>
+                  <span class="gallery-action">Voir <span aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </article>
+            <article class="gallery-item" data-category="habitation">
+              <div class="gallery-frame">
+                <img src="https://images.unsplash.com/photo-1556912113-7a29632399c1?auto=format&fit=crop&w=600&q=80" alt="Avant après nettoyage intérieur" loading="lazy" />
+                <div class="gallery-overlay">
+                  <span class="gallery-tag">Habitation</span>
+                  <span class="gallery-action">Voir <span aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </article>
+            <article class="gallery-item" data-category="professionnels">
+              <div class="gallery-frame">
+                <img src="https://images.unsplash.com/photo-1507567370808-c1094f7e266a?auto=format&fit=crop&w=600&q=80" alt="Avant après nettoyage commercial" loading="lazy" />
+                <div class="gallery-overlay">
+                  <span class="gallery-tag">Professionnels</span>
+                  <span class="gallery-action">Voir <span aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq section" id="faq" style="background:#f3f7fc;">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Questions fréquentes</p>
+              <h2>Tout ce qu’il faut<br /><span>savoir.</span></h2>
+            </div>
+            <p class="section-intro">
+              Retrouvez les réponses aux questions les plus courantes sur nos prestations.
+            </p>
+          </div>
+
+          <div class="faq-list reveal">
+            <details class="faq-item">
+              <summary>Quelles zones intervenez-vous à Brazzaville ?</summary>
+              <p>Nous couvrons tous les quartiers de Brazzaville : Centre-ville, Poto-Poto, Moungali, Ouenzé, Talangaï, Mfilou et Makélékélé.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Comment obtenir un devis ?</summary>
+              <p>Remplissez le formulaire de demande de devis ou contactez-nous directement. Un devis gratuit vous est transmis sous 24 à 48 heures.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Quels modes de paiement acceptez-vous ?</summary>
+              <p>Nous acceptons les paiements en espèces, par mobile money et par virement bancaire.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Fournissez-vous les produits de nettoyage ?</summary>
+              <p>Oui, tous les produits et équipements nécessaires sont fournis par nos équipes.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Combien de temps dure une intervention ?</summary>
+              <p>La durée dépend de la prestation et de la surface. Un lavage auto prend environ 1 à 2 heures, un nettoyage de maison dépend du nombre de pièces.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="zones section" id="zones">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Nos zones d’intervention</p>
+              <h2>Partout à<br /><span>Brazzaville.</span></h2>
+            </div>
+            <p class="section-intro">
+              Nous nous déplaçons dans l’ensemble des quartiers de la capitale congolaise.
+            </p>
+          </div>
+
+          <div class="zones-grid reveal">
+            <div class="zone-chip">Centre-ville</div>
+            <div class="zone-chip">Poto-Poto</div>
+            <div class="zone-chip">Moungali</div>
+            <div class="zone-chip">Ouenzé</div>
+            <div class="zone-chip">Talangaï</div>
+            <div class="zone-chip">Mfilou</div>
+            <div class="zone-chip">Makélékélé</div>
+            <div class="zone-chip">Bacongo</div>
+          </div>
+          <p class="zones-footnote reveal">Votre quartier n’est pas listé ? Contactez-nous, nous intervenons sur toute la ville.</p>
         </div>
       </section>
 
@@ -183,12 +491,35 @@
               <span class="contact-detail-icon" aria-hidden="true">⌖</span>
               <span><small>Notre zone</small><strong>Brazzaville, Congo</strong></span>
             </div>
-            <div class="contact-detail contact-placeholder">
-              <span class="contact-detail-icon" aria-hidden="true">↗</span>
-              <span><small>Téléphone / WhatsApp</small><strong>Coordonnées à ajouter</strong></span>
+            <div class="contact-detail">
+              <span class="contact-detail-icon" aria-hidden="true">☏</span>
+              <span><small>Téléphone</small><strong>+242 06 XXX XX XX</strong></span>
             </div>
-            <p class="contact-hint">Les coordonnées de contact pourront être ajoutées ici.</p>
+            <div class="contact-detail">
+              <span class="contact-detail-icon" aria-hidden="true">↗</span>
+              <span><small>WhatsApp</small><strong>+242 06 XXX XX XX</strong></span>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-icon" aria-hidden="true">✉</span>
+              <span><small>E-mail</small><strong>contact@congoclean.cg</strong></span>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-icon" aria-hidden="true">🕒</span>
+              <span><small>Horaires</small><strong>Lun–Ven 8h–17h, Sam 8h–12h</strong></span>
+            </div>
+            <p class="contact-hint">Les coordonnées affichées sont celles de Congo Clean à Brazzaville.</p>
           </div>
+        </div>
+      </section>
+
+      <section class="cta section" id="reservation">
+        <div class="container cta-panel reveal">
+          <div class="cta-copy">
+            <p class="eyebrow eyebrow-light">Besoin d’un nettoyage ?</p>
+            <h2>Réservez votre<br /><span>prestation en ligne.</span></h2>
+            <p>Choisissez votre service, votre date et votre heure en quelques clics.</p>
+          </div>
+          <a href="reservation.html" class="button button-blue" style="min-width:220px;">Aller à la réservation <span aria-hidden="true">↗</span></a>
         </div>
       </section>
     </main>
@@ -204,8 +535,8 @@
           </span>
           <span class="brand-name">CONGO<span>CLEAN</span></span>
         </a>
-        <p>La propreté, en toute simplicité.</p>
-        <span class="copyright">© <span id="current-year"></span> Congo Clean</span>
+        <p>L’éclat du propre, à votre portée.</p>
+        <span class="copyright">© <span id="current-year"></span> Congo Clean — EMA TECH</span>
       </div>
     </footer>
   </body>

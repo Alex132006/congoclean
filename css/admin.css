@@ -1,0 +1,237 @@
+/* ============================================================
+   admin.css — Tableau de bord administrateur (Congo Clean)
+   Design cohérent avec styles.css (bleu/blanc, DM Sans, Manrope)
+   ============================================================ */
+
+.admin-header {
+  border-bottom-color: rgb(19 41 69 / 12%);
+}
+
+.admin-main {
+  display: flex;
+  gap: 0;
+}
+
+.admin-container {
+  display: flex;
+  width: 100%;
+}
+
+.admin-sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: var(--white);
+  border-right: 1px solid var(--line);
+  padding: 32px 24px;
+  height: calc(100vh - 82px);
+  position: sticky;
+  top: 82px;
+  overflow-y: auto;
+}
+
+.admin-nav-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 16px;
+  padding-left: 4px;
+}
+
+.admin-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 180ms ease;
+  text-decoration: none;
+}
+
+.admin-nav-link:hover {
+  background: var(--blue-soft);
+  color: var(--blue);
+}
+
+.admin-nav-link.active {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.admin-content {
+  flex: 1;
+  padding: 32px 40px;
+  overflow-y: auto;
+  background: var(--paper);
+}
+
+.admin-section {
+  display: none;
+}
+
+.admin-section.active {
+  display: block;
+}
+
+.admin-section-header {
+  margin-bottom: 30px;
+}
+
+.admin-section-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+
+.admin-section-header p {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0;
+}
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: var(--white);
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+}
+
+.stat-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.stat-value {
+  font-size: 22px;
+  font-weight: 800;
+  font-family: var(--font-heading);
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.admin-quick-actions {
+  margin-bottom: 30px;
+}
+
+.admin-quick-actions h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 14px;
+}
+
+.quick-grid {
+  display: flex;
+  gap: 12px;
+}
+
+.table-wrap {
+  background: var(--white);
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.admin-table th {
+  text-align: left;
+  padding: 14px 18px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+  font-size: 11px;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.admin-table td {
+  padding: 14px 18px;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+
+.admin-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.admin-table tr:hover td {
+  background: rgb(234 243 255 / 40%);
+}
+
+.admin-table tbody td[colspan] {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 32px;
+}
+
+.admin-nav {
+  margin-bottom: 24px;
+}
+
+.reveal {
+  animation: rise-in 650ms both;
+}
+
+#admin-logout {
+  margin-left: auto;
+  background: transparent;
+  border: 1px solid rgb(255 255 255 / 40%);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+#admin-logout:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 900px) {
+  .admin-sidebar {
+    display: none;
+  }
+
+  .admin-content {
+    padding: 24px 20px;
+  }
+
+  .admin-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+  }
+
+  .admin-table {
+    min-width: 600px;
+  }
+
+  .quick-grid {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Galerie avant/après des réalisations de nettoyage de Congo Clean à Brazzaville. Filtres par catégorie."
+    />
+    <meta name="theme-color" content="#f5f8fc" />
+    <title>Galerie avant/après — Congo Clean</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/gallery.css" />
+    <script src="js/script.js" defer></script>
+    <script src="js/gallery.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="brand" href="index.html#accueil" aria-label="Congo Clean, accueil">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M20 3.5 23.8 15l11.7 3.8-11.7 3.8L20 34.5l-3.8-11.9L4.5 18.8 16.2 15 20 3.5Z" fill="currentColor" />
+              <path d="m31 4 1.7 5.2L38 11l-5.3 1.8L31 18l-1.8-5.2L24 11l5.2-1.8L31 4Z" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-name">CONGO<span>CLEAN</span></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="sr-only">Ouvrir le menu</span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Navigation principale">
+          <a href="index.html#accueil">Accueil</a>
+          <a href="services.html">Nos services</a>
+          <a href="reservation.html">Réserver en ligne</a>
+          <a href="devis.html">Demander un devis</a>
+          <a href="index.html#contact">Contact</a>
+          <a class="button button-small button-blue" href="index.html#accueil">Retour accueil <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="page-header">
+        <div class="container">
+          <p class="eyebrow reveal"><span class="eyebrow-dot"></span> Nos réalisations</p>
+          <h1 class="reveal">Avant / Après,<br /><span>le résultat parle.</span></h1>
+          <p class="section-intro reveal">
+            Exemples concrets d’interventions de nettoyage réalisées à Brazzaville.
+          </p>
+        </div>
+      </section>
+
+      <section class="gallery section">
+        <div class="container">
+          <div class="gallery-filters reveal">
+            <button class="filter-btn active" data-filter="all">Toutes les catégories</button>
+            <button class="filter-btn" data-filter="automobile">Automobile</button>
+            <button class="filter-btn" data-filter="textile">Textile</button>
+            <button class="filter-btn" data-filter="chantier">Après chantier</button>
+            <button class="filter-btn" data-filter="complementaires">Complémentaires</button>
+          </div>
+
+          <div class="gallery-grid reveal" id="gallery-grid">
+            <article class="gallery-item" data-category="automobile">
+              <div class="gallery-frame">
+                <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=800&q=80" alt="Avant après lavage auto" loading="lazy" />
+                <div class="gallery-overlay">
+                  <span class="gallery-tag">Nettoyage automobile</span>
+                  <span class="gallery-action">Voir <span aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </article>
+            <article class="gallery-item" data-category="textile">
+              <div class="gallery-frame">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Avant après nettoyage textile" loading="lazy" />
+                <div class="gallery-overlay">
+                  <span class="gallery-tag">Nettoyage textile</span>
+                  <span class="gallery-action">Voir <span aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </article>
+            <article class="gallery-item" data-category="chantier">
+              <div class="gallery-frame">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="Avant après nettoyage chantier" loading="lazy" />
+                <div class="gallery-overlay">
+                  <span class="gallery-tag">Après chantier</span>
+                  <span class="gallery-action">Voir <span aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </article>
+            <article class="gallery-item" data-category="automobile">
+              <div class="gallery-frame">
+                <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=800&q=80" alt="Avant après detailing" loading="lazy" />
+                <div class="gallery-overlay">
+                  <span class="gallery-tag">Nettoyage automobile</span>
+                  <span class="gallery-action">Voir <span aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </article>
+            <article class="gallery-item" data-category="textile">
+              <div class="gallery-frame">
+                <img src="https://images.unsplash.com/photo-1556912113-7a29632399c1?auto=format&fit=crop&w=800&q=80" alt="Avant après nettoyage intérieur textile" loading="lazy" />
+                <div class="gallery-overlay">
+                  <span class="gallery-tag">Nettoyage textile</span>
+                  <span class="gallery-action">Voir <span aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </article>
+            <article class="gallery-item" data-category="chantier">
+              <div class="gallery-frame">
+                <img src="https://images.unsplash.com/photo-1507567370808-c1094f7e266a?auto=format&fit=crop&w=800&q=80" alt="Avant après nettoyage commercial" loading="lazy" />
+                <div class="gallery-overlay">
+                  <span class="gallery-tag">Après chantier</span>
+                  <span class="gallery-action">Voir <span aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </article>
+            <article class="gallery-item" data-category="complementaires">
+              <div class="gallery-frame">
+                <img src="https://images.unsplash.com/photo-1581539286207-6db87943b42c?auto=format&fit=crop&w=800&q=80" alt="Avant après vitrerie" loading="lazy" />
+                <div class="gallery-overlay">
+                  <span class="gallery-tag">Vitrerie</span>
+                  <span class="gallery-action">Voir <span aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </article>
+            <article class="gallery-item" data-category="complementaires">
+              <div class="gallery-frame">
+                <img src="https://images.unsplash.com/photo-1544717297-fa65b2947448?auto=format&fit=crop&w=800&q=80" alt="Avant après désinfection" loading="lazy" />
+                <div class="gallery-overlay">
+                  <span class="gallery-tag">Désinfection</span>
+                  <span class="gallery-action">Voir <span aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="gallery-empty" id="gallery-empty" style="display:none; text-align:center; color:var(--muted); font-size:13px; margin-top:30px;">
+            Aucune réalisation trouvée pour cette catégorie.
+          </p>
+        </div>
+      </section>
+
+      <section class="cta section" id="cta-reservation">
+        <div class="container cta-panel reveal">
+          <div class="cta-copy">
+            <p class="eyebrow eyebrow-light">Inspiré par ces résultats ?</p>
+            <h2>Demandez votre<br /><span>propre intervention.</span></h2>
+            <p>Contactez-nous pour un devis gratuit adapté à votre besoin.</p>
+          </div>
+          <a href="devis.html" class="button button-blue" style="min-width:220px;">Demander un devis <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <a class="brand footer-brand" href="index.html#accueil" aria-label="Congo Clean, retour en haut">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M20 3.5 23.8 15l11.7 3.8-11.7 3.8L20 34.5l-3.8-11.9L4.5 18.8 16.2 15 20 3.5Z" fill="currentColor" />
+              <path d="m31 4 1.7 5.2L38 11l-5.3 1.8L31 18l-1.8-5.2L24 11l5.2-1.8L31 4Z" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-name">CONGO<span>CLEAN</span></span>
+        </a>
+        <p>L’éclat du propre, à votre portée.</p>
+        <span class="copyright">© <span id="current-year"></span> Congo Clean — EMA TECH</span>
+      </div>
+    </footer>
+  </body>
+</html>

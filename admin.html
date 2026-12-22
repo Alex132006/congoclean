@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tableau de bord administrateur privé — Congo Clean. Gestion des clients, réservations, devis, services, tarifs, promotions, employés, équipes, planning, interventions, photos, paiements, dépenses, revenus et rapports."
+    />
+    <meta name="theme-color" content="#f5f8fc" />
+    <title>Tableau de bord administrateur — Congo Clean</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/admin.css" />
+    <script src="js/script.js" defer></script>
+    <script src="js/admin.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header admin-header">
+      <div class="container header-content">
+        <a class="brand" href="../index.html#accueil" aria-label="Congo Clean, accueil">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M20 3.5 23.8 15l11.7 3.8-11.7 3.8L20 34.5l-3.8-11.9L4.5 18.8 16.2 15 20 3.5Z" fill="currentColor" />
+              <path d="m31 4 1.7 5.2L38 11l-5.3 1.8L31 18l-1.8-5.2L24 11l5.2-1.8L31 4Z" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-name">CONGO<span>CLEAN</span> <span style="font-weight:500;font-size:11px;letter-spacing:0.02em;color:var(--muted);">Admin</span></span>
+        </a>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Navigation administration">
+          <a href="../index.html#accueil">Voir le site</a>
+          <a href="#reservations">Réservations</a>
+          <a href="#devis">Devis</a>
+          <a href="#clients">Clients</a>
+          <a href="#services">Services</a>
+          <a href="#planning">Planning</a>
+          <a href="#rapports">Rapports</a>
+          <a class="button button-small button-blue" href="#" id="admin-logout">Déconnexion <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="admin-main">
+      <div class="admin-container">
+        <aside class="admin-sidebar">
+          <nav class="admin-nav">
+            <h3 class="admin-nav-title">Navigation</h3>
+            <a href="#dashboard" class="admin-nav-link active" data-section="dashboard">Tableau de bord</a>
+            <a href="#reservations" class="admin-nav-link" data-section="reservations">Réservations</a>
+            <a href="#devis" class="admin-nav-link" data-section="devis">Devis</a>
+            <a href="#clients" class="admin-nav-link" data-section="clients">Clients</a>
+            <a href="#services" class="admin-nav-link" data-section="services">Services &amp; tarifs</a>
+            <a href="#promotions" class="admin-nav-link" data-section="promotions">Promotions</a>
+            <a href="#employes" class="admin-nav-link" data-section="employes">Employés &amp; équipes</a>
+            <a href="#planning" class="admin-nav-link" data-section="planning">Planning &amp; interventions</a>
+            <a href="#photos" class="admin-nav-link" data-section="photos">Photos</a>
+            <a href="#paiements" class="admin-nav-link" data-section="paiements">Paiements</a>
+            <a href="#depenses" class="admin-nav-link" data-section="depenses">Dépenses</a>
+            <a href="#rapports" class="admin-nav-link" data-section="rapports">Rapports</a>
+          </nav>
+        </aside>
+
+        <div class="admin-content">
+          <section id="dashboard" class="admin-section active">
+            <div class="admin-section-header reveal">
+              <h2>Tableau de bord</h2>
+              <p>Vue d’ensemble de l’activité Congo Clean.</p>
+            </div>
+            <div class="admin-stats reveal">
+              <div class="stat-card">
+                <span class="stat-label">Réservations en attente</span>
+                <span class="stat-value" id="stat-bookings">—</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-label">Devis en cours</span>
+                <span class="stat-value" id="stat-quotes">—</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-label">Clients</span>
+                <span class="stat-value" id="stat-clients">—</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-label">Revenus du mois</span>
+                <span class="stat-value" id="stat-revenue">— FCFA</span>
+              </div>
+            </div>
+            <div class="admin-quick-actions reveal">
+              <h3>Actions rapides</h3>
+              <div class="quick-grid">
+                <a href="reservation.html" class="button button-blue">Nouvelle réservation</a>
+                <a href="devis.html" class="button button-blue">Nouveau devis</a>
+                <a href="services.html" class="button button-blue">Gérer les services</a>
+              </div>
+            </div>
+          </section>
+
+          <section id="reservations" class="admin-section">
+            <div class="admin-section-header reveal">
+              <h2>Réservations</h2>
+              <p>Gestion des demandes de réservation en ligne.</p>
+            </div>
+            <div class="table-wrap reveal">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Client</th>
+                    <th>Prestation</th>
+                    <th>Date</th>
+                    <th>Heure</th>
+                    <th>Quartier</th>
+                    <th>Statut</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="reservations-table-body">
+                  <tr>
+                    <td colspan="7">Aucune réservation pour le moment.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="devis" class="admin-section">
+            <div class="admin-section-header reveal">
+              <h2>Devis</h2>
+              <p>Gestion des demandes de devis et pièces jointes.</p>
+            </div>
+            <div class="table-wrap reveal">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Client</th>
+                    <th>Prestation</th>
+                    <th>Surface</th>
+                    <th>Date demande</th>
+                    <th>Statut</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="quotes-table-body">
+                  <tr>
+                    <td colspan="6">Aucun devis pour le moment.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="clients" class="admin-section">
+            <div class="admin-section-header reveal">
+              <h2>Clients</h2>
+              <p>Gestion du fichier clients.</p>
+            </div>
+            <div class="table-wrap reveal">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Nom</th>
+                    <th>E-mail</th>
+                    <th>Téléphone</th>
+                    <th>Ville / Quartier</th>
+                    <th>Dernière intervention</th>
+                  </tr>
+                </thead>
+                <tbody id="clients-table-body">
+                  <tr>
+                    <td colspan="5">Aucun client pour le moment.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="services" class="admin-section">
+            <div class="admin-section-header reveal">
+              <h2>Services &amp; tarifs</h2>
+              <p>Configuration du catalogue de prestations et des prix.</p>
+            </div>
+            <div class="table-wrap reveal">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Service</th>
+                    <th>Catégorie</th>
+                    <th>Prix</th>
+                    <th>Statut</th>
+                  </tr>
+                </thead>
+                <tbody id="services-table-body">
+                  <tr>
+                    <td colspan="4">Aucun service configuré.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="promotions" class="admin-section">
+            <div class="admin-section-header reveal">
+              <h2>Promotions</h2>
+              <p>Création et suivi des offres promotionnelles.</p>
+            </div>
+            <div class="table-wrap reveal">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Offre</th>
+                    <th>Réduction</th>
+                    <th>Début</th>
+                    <th>Fin</th>
+                    <th>Statut</th>
+                  </tr>
+                </thead>
+                <tbody id="promotions-table-body">
+                  <tr>
+                    <td colspan="5">Aucune promotion pour le moment.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="employes" class="admin-section">
+            <div class="admin-section-header reveal">
+              <h2>Employés &amp; équipes</h2>
+              <p>Gestion du personnel et des équipes d’intervention.</p>
+            </div>
+            <div class="table-wrap reveal">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Nom</th>
+                    <th>Rôle</th>
+                    <th>Téléphone</th>
+                    <th>Équipe</th>
+                    <th>Statut</th>
+                  </tr>
+                </thead>
+                <tbody id="employes-table-body">
+                  <tr>
+                    <td colspan="5">Aucun employé pour le moment.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="planning" class="admin-section">
+            <div class="admin-section-header reveal">
+              <h2>Planning &amp; interventions</h2>
+              <p>Organisation des interventions sur le terrain.</p>
+            </div>
+            <div class="table-wrap reveal">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th>Intervention</th>
+                    <th>Client</th>
+                    <th>Employé assigné</th>
+                    <th>Statut</th>
+                  </tr>
+                </thead>
+                <tbody id="planning-table-body">
+                  <tr>
+                    <td colspan="5">Aucune intervention planifiée.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="photos" class="admin-section">
+            <div class="admin-section-header reveal">
+              <h2>Photos</h2>
+              <p>Gestion des galeries avant/après et pièces jointes devis.</p>
+            </div>
+            <div class="table-wrap reveal">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Fichier</th>
+                    <th>Catégorie</th>
+                    <th>Lien associé</th>
+                    <th>Date upload</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="photos-table-body">
+                  <tr>
+                    <td colspan="5">Aucune photo pour le moment.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="paiements" class="admin-section">
+            <div class="admin-section-header reveal">
+              <h2>Paiements</h2>
+              <p>Suivi des règlements clients.</p>
+            </div>
+            <div class="table-wrap reveal">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Client</th>
+                    <th>Facture</th>
+                    <th>Montant</th>
+                    <th>Date</th>
+                    <th>Statut</th>
+                  </tr>
+                </thead>
+                <tbody id="paiements-table-body">
+                  <tr>
+                    <td colspan="5">Aucun paiement enregistré.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="depenses" class="admin-section">
+            <div class="admin-section-header reveal">
+              <h2>Dépenses</h2>
+              <p>Suivi des charges d’exploitation.</p>
+            </div>
+            <div class="table-wrap reveal">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Libellé</th>
+                    <th>Catégorie</th>
+                    <th>Montant</th>
+                    <th>Date</th>
+                  </tr>
+                </thead>
+                <tbody id="depenses-table-body">
+                  <tr>
+                    <td colspan="4">Aucune dépense enregistrée.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="rapports" class="admin-section">
+            <div class="admin-section-header reveal">
+              <h2>Rapports</h2>
+              <p>Indicateurs d’activité et exports.</p>
+            </div>
+            <div class="admin-stats reveal">
+              <div class="stat-card">
+                <span class="stat-label">Interventions ce mois</span>
+                <span class="stat-value">—</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-label">Taux de satisfaction</span>
+                <span class="stat-value">— %</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-label">Chiffre d’affaires</span>
+                <span class="stat-value">— FCFA</span>
+              </div>
+            </div>
+            <div class="reveal" style="margin-top:24px;">
+              <button class="button button-blue" id="export-rapport">Exporter le rapport (CSV)</button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <a class="brand footer-brand" href="../index.html#accueil" aria-label="Congo Clean, retour en haut">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M20 3.5 23.8 15l11.7 3.8-11.7 3.8L20 34.5l-3.8-11.9L4.5 18.8 16.2 15 20 3.5Z" fill="currentColor" />
+              <path d="m31 4 1.7 5.2L38 11l-5.3 1.8L31 18l-1.8-5.2L24 11l5.2-1.8L31 4Z" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-name">CONGO<span>CLEAN</span></span>
+        </a>
+        <p>Espace administrateur réservé</p>
+        <span class="copyright">© <span id="current-year"></span> Congo Clean — EMA TECH</span>
+      </div>
+    </footer>
+  </body>
+</html>
