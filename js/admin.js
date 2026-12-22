@@ -57,7 +57,7 @@
       if (confirm("Voulez-vous vraiment vous déconnecter ?")) {
         // TODO : appeler l'API de déconnexion puis rediriger
         // await fetch(`${API_BASE}/auth/logout`, { method: "POST" });
-        window.location.href = "../index.html";
+        window.location.href = "index.html";
       }
     });
   }
