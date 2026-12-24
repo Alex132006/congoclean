@@ -186,8 +186,8 @@
 
       try {
         // TODO : décommenter lorsque le backend est déployé
-        // await submitQuote(formData, selectedFiles);
-        // console.log("Devis enregistré :", result);
+        await submitQuote(formData, selectedFiles);
+        console.log("Devis enregistré :", result);
 
         // Simulation d’attente API (à retirer en production)
         await new Promise((resolve) => setTimeout(resolve, 800));
